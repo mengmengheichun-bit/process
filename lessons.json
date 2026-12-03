@@ -22,6 +22,14 @@
       "path": "Landfill_Lab.html",
       "description": "",
       "tags": []
+    },
+    {
+      "id": "aluminium-recycling-lab",
+      "title": "Aluminium_Recycling_Lab",
+      "type": "Process",
+      "path": "Aluminium_Recycling_Lab.html",
+      "description": "",
+      "tags": []
     }
   ]
 }
